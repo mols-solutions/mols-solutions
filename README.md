@@ -110,4 +110,4 @@ Dois sócios. Quem conversa com você é quem constrói.
 
 Conta o desafio. A gente dá forma à solução.
 
-**[Chamar no WhatsApp](https://wa.me/5516997295436)** ou escrever para **[contato@mols.com.br](mailto:contato@mols.com.br)**
+**[WhatsApp do Matheus](https://wa.me/5516997295436)** | **[WhatsApp do Marcos](https://wa.me/5516997575401)** ou escrever para **[contato@mols.com.br](mailto:contato@mols.com.br)**
